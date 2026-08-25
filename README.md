@@ -1,3 +1,5 @@
+
+
 # kb-sieve
 
 **An LLM-friendly sieve for retrieval-augmented generation over auditable knowledge packs.**
@@ -46,6 +48,8 @@ cd /path/to/output/my-kb
 ./kbtool query --query "question" --out runs/r1.md
 ./kbtool read --doc-id <id> --around <line>
 ```
+
+Use the `doc_id` and line number from the `query` output as the `read` arguments.
 
 ## Design
 
